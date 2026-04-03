@@ -1,0 +1,66 @@
+/* ============================================================
+   SAFFRON FEAST — CSS VARIABLES & THEME
+   variables.css
+   ============================================================ */
+
+:root {
+  /* ── Brand Colors ── */
+  --primary:        #E85D04;
+  --primary-dark:   #C44D00;
+  --primary-light:  rgba(232, 93, 4, 0.08);
+  --secondary:      #F48C06;
+  --accent:         #FAA307;
+  --gold:           #FFBA08;
+
+  /* ── Light Theme ── */
+  --bg:             #FFFDF9;
+  --bg2:            #FFF8F0;
+  --card:           #FFFFFF;
+  --text:           #2D1600;
+  --text2:          #6B3A1F;
+  --text3:          #A06040;
+  --border:         rgba(232, 93, 4, 0.12);
+  --border2:        rgba(232, 93, 4, 0.22);
+
+  /* ── Dark Base ── */
+  --dark:           #1A0A00;
+  --dark2:          #2D1600;
+
+  /* ── Shadows ── */
+  --shadow-sm:      0 2px 12px rgba(232, 93, 4, 0.08);
+  --shadow:         0 8px 40px rgba(232, 93, 4, 0.12);
+  --shadow-lg:      0 20px 80px rgba(232, 93, 4, 0.18);
+  --shadow-xl:      0 30px 100px rgba(232, 93, 4, 0.24);
+
+  /* ── Layout ── */
+  --nav-h:          72px;
+  --radius-sm:      8px;
+  --radius:         16px;
+  --radius-lg:      24px;
+  --radius-xl:      32px;
+  --max-w:          1280px;
+
+  /* ── Typography ── */
+  --font-display:   'Playfair Display', Georgia, serif;
+  --font-body:      'DM Sans', -apple-system, sans-serif;
+
+  /* ── Transitions ── */
+  --ease:           cubic-bezier(0.4, 0, 0.2, 1);
+  --transition:     all 0.35s var(--ease);
+  --transition-fast: all 0.18s var(--ease);
+}
+
+/* ── Dark Mode Overrides ── */
+[data-theme="dark"] {
+  --bg:             #0F0600;
+  --bg2:            #1A0A00;
+  --card:           #200C00;
+  --text:           #FFF3E6;
+  --text2:          #FFCFA0;
+  --text3:          #D4956A;
+  --border:         rgba(244, 140, 6, 0.15);
+  --border2:        rgba(244, 140, 6, 0.28);
+  --shadow:         0 8px 40px rgba(0, 0, 0, 0.4);
+  --shadow-lg:      0 20px 80px rgba(0, 0, 0, 0.6);
+  --shadow-xl:      0 30px 100px rgba(0, 0, 0, 0.75);
+}

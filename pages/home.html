@@ -1,0 +1,245 @@
+<!-- ============================================================
+     SAFFRON FEAST — HOME PAGE
+     pages/home.html
+     ============================================================ -->
+
+<!-- This file is injected into #home-page by the page loader.
+     In a Node/Express setup, use: res.render('home') or fetch + innerHTML -->
+
+<section class="hero">
+  <img
+    class="hero-bg-img"
+    src="https://images.unsplash.com/photo-1555244162-803834f70033?w=1600&q=80"
+    alt="Elegant catering buffet setup"
+    fetchpriority="high"
+  >
+  <div class="hero-overlay"></div>
+  <div class="hero-content container" style="padding-top: calc(var(--nav-h) + 40px); padding-bottom: 60px;">
+    <div class="hero-badge">
+      <i class="fas fa-star" aria-hidden="true"></i>
+      India's #1 Premium Catering Service
+    </div>
+    <h1>
+      Delicious Catering<br>
+      for <em>Every Occasion</em>
+    </h1>
+    <p class="hero-desc">
+      From intimate gatherings to grand weddings — we craft unforgettable culinary
+      experiences that delight every palate and create lasting memories.
+    </p>
+    <div class="hero-btns">
+      <button class="btn btn-hero btn-hero-primary" data-page="booking">
+        <i class="fas fa-calendar-check" aria-hidden="true"></i> Book Now
+      </button>
+      <button class="btn btn-hero btn-hero-outline" data-page="menu">
+        <i class="fas fa-utensils" aria-hidden="true"></i> Explore Menu
+      </button>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <strong>2,500+</strong>
+        <span>Events Catered</span>
+      </div>
+      <div class="hero-stat">
+        <strong>98%</strong>
+        <span>Happy Clients</span>
+      </div>
+      <div class="hero-stat">
+        <strong>150+</strong>
+        <span>Signature Dishes</span>
+      </div>
+      <div class="hero-stat">
+        <strong>12 Yrs</strong>
+        <span>Experience</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">
+    <i class="fas fa-chevron-down" style="display:block;margin-bottom:4px"></i>
+    SCROLL
+  </div>
+</section>
+
+<!-- ── Popular Dishes ── -->
+<section class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">
+        <i class="fas fa-fire" aria-hidden="true"></i> Popular Picks
+      </div>
+      <h2 class="section-title">Our Signature <em>Dishes</em></h2>
+      <p class="section-desc">
+        Handcrafted by our master chefs using the finest ingredients — each dish
+        tells a story of tradition, passion, and culinary innovation.
+      </p>
+    </div>
+    <div class="dishes-grid" id="home-dishes"></div>
+    <div style="text-align:center; margin-top:40px" class="reveal">
+      <button class="btn btn-outline btn-lg" data-page="menu">
+        <i class="fas fa-utensils"></i> View Full Menu
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ── Services Preview ── -->
+<section class="section section-bg">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">
+        <i class="fas fa-concierge-bell" aria-hidden="true"></i> What We Offer
+      </div>
+      <h2 class="section-title">Catering for <em>Every Event</em></h2>
+      <p class="section-desc">
+        Tailored packages designed to make your most special moments
+        truly extraordinary — from concept to final presentation.
+      </p>
+    </div>
+    <div class="services-grid" id="home-services"></div>
+    <div style="text-align:center; margin-top:44px" class="reveal">
+      <button class="btn btn-outline btn-lg" data-page="services">
+        <i class="fas fa-arrow-right"></i> All Services & Packages
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ── Testimonials ── -->
+<section class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">
+        <i class="fas fa-heart" aria-hidden="true"></i> Client Love
+      </div>
+      <h2 class="section-title">What Our <em>Clients Say</em></h2>
+      <p class="section-desc">Real stories from real clients who trusted us with their most memorable events.</p>
+    </div>
+    <div class="testimonials-grid" id="testimonials-grid"></div>
+  </div>
+</section>
+
+<!-- ── Order Tracking ── -->
+<section class="section section-bg">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">
+        <i class="fas fa-truck" aria-hidden="true"></i> Live Tracking
+      </div>
+      <h2 class="section-title">Track Your <em>Order</em></h2>
+      <p class="section-desc">Stay updated in real-time as we prepare and deliver your catering experience.</p>
+    </div>
+    <div class="tracking-card reveal">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px; margin-bottom:8px">
+        <div>
+          <p style="font-weight:600; font-size:16px">Order #SF-2025-1842 · Wedding Package</p>
+          <p style="font-size:13px; color:var(--text3); margin-top:2px">Priya & Rahul's Reception — Leela Palace, Bengaluru</p>
+        </div>
+        <span style="background:rgba(232,93,4,0.1); color:var(--primary); padding:6px 16px; border-radius:20px; font-size:13px; font-weight:600">
+          On the Way 🚚
+        </span>
+      </div>
+      <div class="track-steps" id="track-steps"></div>
+      <p style="text-align:center; color:var(--text2); font-size:14px; margin-top:4px">
+        🚚 Your team is <strong>12 km away</strong> · ETA <strong>35 minutes</strong>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA Banner ── -->
+<section class="section" style="background:linear-gradient(135deg,var(--dark),var(--primary-dark)); text-align:center;">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label" style="background:rgba(255,255,255,0.12);color:#fff;margin:0 auto 20px;display:inline-flex">
+        <i class="fas fa-calendar-check"></i> Ready to Book?
+      </div>
+      <h2 style="color:#fff; margin-bottom:14px">Let's Create Something <em style="color:var(--gold)">Extraordinary</em></h2>
+      <p style="color:rgba(255,255,255,0.75); max-width:520px; margin:0 auto 32px; font-size:17px; line-height:1.7">
+        Tell us about your event and we'll design a custom menu that leaves your guests speechless.
+      </p>
+      <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap">
+        <button class="btn btn-hero btn-hero-primary" data-page="booking">
+          <i class="fas fa-calendar-check"></i> Get a Free Quote
+        </button>
+        <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="btn btn-hero btn-hero-outline">
+          <i class="fab fa-whatsapp"></i> WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer style="background:var(--dark); color:rgba(255,255,255,0.8); padding:64px 0 0;">
+  <div class="container">
+    <div class="footer-grid" style="display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:48px;">
+
+      <div>
+        <div style="font-family:var(--font-display); font-size:26px; color:#fff; margin-bottom:12px;">
+          🍽 <span style="color:var(--gold)">Saffron</span> Feast
+        </div>
+        <p style="font-size:14px; line-height:1.8; opacity:0.65; margin-bottom:20px;">
+          Creating unforgettable culinary experiences for weddings, corporate events,
+          birthdays, and celebrations across India since 2012.
+        </p>
+        <div style="display:flex; gap:10px;">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/919876543210" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 style="font-size:16px; color:#fff; margin-bottom:16px; font-family:var(--font-display);">Quick Links</h4>
+        <span class="footer-link" data-page="home">Home</span>
+        <span class="footer-link" data-page="menu">Our Menu</span>
+        <span class="footer-link" data-page="services">Services</span>
+        <span class="footer-link" data-page="booking">Book Now</span>
+        <span class="footer-link" data-page="contact">Contact</span>
+      </div>
+
+      <div>
+        <h4 style="font-size:16px; color:#fff; margin-bottom:16px; font-family:var(--font-display);">Services</h4>
+        <span class="footer-link">Wedding Catering</span>
+        <span class="footer-link">Corporate Events</span>
+        <span class="footer-link">Birthday Parties</span>
+        <span class="footer-link">Live Food Counters</span>
+        <span class="footer-link">Home Delivery</span>
+      </div>
+
+      <div>
+        <h4 style="font-size:16px; color:#fff; margin-bottom:16px; font-family:var(--font-display);">Contact Us</h4>
+        <span class="footer-link"><i class="fas fa-phone" style="color:var(--primary);margin-right:8px;width:14px"></i>+91 98765 43210</span>
+        <span class="footer-link"><i class="fas fa-envelope" style="color:var(--primary);margin-right:8px;width:14px"></i>hello@saffronfeast.in</span>
+        <span class="footer-link"><i class="fas fa-map-marker-alt" style="color:var(--primary);margin-right:8px;width:14px"></i>Bengaluru, Karnataka</span>
+        <span class="footer-link"><i class="fas fa-clock" style="color:var(--primary);margin-right:8px;width:14px"></i>Mon–Sun · 8 AM–10 PM</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="border-top:1px solid rgba(255,255,255,0.08); padding:20px 0; text-align:center; font-size:13px; opacity:0.4;">
+    <div class="container">
+      <p>© 2025 Saffron Feast Premium Catering. All Rights Reserved. Made with ❤️ in Bengaluru</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .social-link {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: rgba(255,255,255,0.08); display: inline-flex;
+    align-items: center; justify-content: center;
+    color: #fff; font-size: 16px; transition: var(--transition);
+    text-decoration: none;
+  }
+  .social-link:hover { background: var(--primary); transform: translateY(-3px); }
+  .footer-link {
+    display: block; font-size: 14px; opacity: 0.65; margin-bottom: 10px;
+    cursor: pointer; transition: var(--transition-fast);
+  }
+  .footer-link:hover { opacity: 1; color: var(--gold); }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; }
+  @media (max-width: 1024px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 640px)  { .footer-grid { grid-template-columns: 1fr; gap: 28px; } }
+</style>

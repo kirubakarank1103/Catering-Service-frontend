@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saffron Feast — Premium Catering for Weddings, Birthdays, Corporate Events & More">
+  <title>Saffron Feast — Premium Catering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="preloader-ring">🍽</div>
+  <div class="preloader-brand"><span>Saffron</span> Feast</div>
+  <div class="preloader-tagline">Premium Catering</div>
+  <div class="preloader-dots">
+    <span></span><span></span><span></span>
+  </div>
+</div>
+
+<!-- AUTH OVERLAY -->
+<div id="auth-overlay">
+  <div class="auth-card">
+    <div class="auth-logo">
+      <span class="logo-icon">🍽</span>
+      <h2>Saffron Feast</h2>
+      <p>Premium Catering for Every Occasion</p>
+    </div>
+    <div class="auth-tabs">
+      <div class="auth-tab active" data-tab="signin">Sign In</div>
+      <div class="auth-tab" data-tab="signup">Sign Up</div>
+    </div>
+    <div id="signin-form">
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" class="form-control" id="signin-email" placeholder="you@example.com" autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" class="form-control" id="signin-pass" placeholder="••••••••" autocomplete="current-password">
+      </div>
+      <button id="signin-btn" class="btn btn-primary btn-full btn-lg">Sign In to Your Account</button>
+      <div class="divider"><span>or continue with</span></div>
+      <button class="btn-google">
+        <svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20H24v8h11.3C33.5 33 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.1 7.9 2.9L37 9.8C33.4 6.5 29 4.5 24 4.5 12.7 4.5 3.5 13.7 3.5 25S12.7 45.5 24 45.5c10.5 0 19.5-7.1 19.5-20.5 0-1.3-.1-2.7-.4-4z"/><path fill="#FF3D00" d="M6.3 14.8l6.6 4.8C14.6 15.2 19 12 24 12c3.1 0 5.8 1.1 7.9 2.9L37 9.8C33.4 6.5 29 4.5 24 4.5c-7.7 0-14.3 4.3-17.7 10.3z"/><path fill="#4CAF50" d="M24 45.5c5 0 9.4-1.8 12.9-4.8l-6.3-5.2C28.8 37 26.5 38 24 38c-5.2 0-9.5-3-11.3-7.4l-6.6 5C9.7 41.4 16.3 45.5 24 45.5z"/><path fill="#1976D2" d="M43.6 20H24v8h11.3c-1 2.7-2.8 4.9-5.2 6.4l6.3 5.2C41.2 36.5 44 31 44 24.5c0-1.5-.1-3-.4-4.5z"/></svg>
+        Continue with Google
+      </button>
+    </div>
+    <div id="signup-form" style="display:none">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" class="form-control" id="signup-name" placeholder="Your full name" autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" class="form-control" id="signup-email" placeholder="you@example.com" autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" class="form-control" id="signup-pass" placeholder="Min 6 characters" autocomplete="new-password">
+      </div>
+      <button id="signup-btn" class="btn btn-primary btn-full btn-lg">Create My Account</button>
+      <div class="divider"><span>or</span></div>
+      <button class="btn-google">
+        <svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20H24v8h11.3C33.5 33 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.1 7.9 2.9L37 9.8C33.4 6.5 29 4.5 24 4.5 12.7 4.5 3.5 13.7 3.5 25S12.7 45.5 24 45.5c10.5 0 19.5-7.1 19.5-20.5 0-1.3-.1-2.7-.4-4z"/><path fill="#FF3D00" d="M6.3 14.8l6.6 4.8C14.6 15.2 19 12 24 12c3.1 0 5.8 1.1 7.9 2.9L37 9.8C33.4 6.5 29 4.5 24 4.5c-7.7 0-14.3 4.3-17.7 10.3z"/><path fill="#4CAF50" d="M24 45.5c5 0 9.4-1.8 12.9-4.8l-6.3-5.2C28.8 37 26.5 38 24 38c-5.2 0-9.5-3-11.3-7.4l-6.6 5C9.7 41.4 16.3 45.5 24 45.5z"/><path fill="#1976D2" d="M43.6 20H24v8h11.3c-1 2.7-2.8 4.9-5.2 6.4l6.3 5.2C41.2 36.5 44 31 44 24.5c0-1.5-.1-3-.4-4.5z"/></svg>
+        Sign up with Google
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <div class="nav-logo" data-page="home">
+      <div class="nav-logo-text"><span>Saffron</span> Feast</div>
+      <small class="nav-logo-sub">Premium Catering</small>
+    </div>
+    <div class="nav-links" role="menubar">
+      <div class="nav-link active" data-page="home" role="menuitem">Home</div>
+      <div class="nav-link" data-page="services" role="menuitem">Services</div>
+      <div class="nav-link" data-page="menu" role="menuitem">Menu</div>
+      <div class="nav-link" data-page="booking" role="menuitem">Book Now</div>
+      <div class="nav-link" data-page="contact" role="menuitem">Contact</div>
+    </div>
+    <div class="nav-actions">
+      <div class="nav-icon-btn" id="theme-btn" title="Toggle dark mode" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+      </div>
+      <div class="nav-icon-btn" id="cart-toggle-btn" aria-label="Shopping cart">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-badge" id="cart-count">0</span>
+      </div>
+      <div class="profile-btn" data-page="booking" title="My Account">SF</div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" role="menu" aria-label="Mobile navigation">
+  <div class="mob-link" data-page="home"><i class="fas fa-home"></i> Home</div>
+  <div class="mob-link" data-page="services"><i class="fas fa-concierge-bell"></i> Services</div>
+  <div class="mob-link" data-page="menu"><i class="fas fa-utensils"></i> Menu</div>
+  <div class="mob-link" data-page="booking"><i class="fas fa-calendar-check"></i> Book Now</div>
+  <div class="mob-link" data-page="contact"><i class="fas fa-phone"></i> Contact</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════
+     HOME PAGE
+     ══════════════════════════════════════════════════════ -->
+<div id="home-page" class="page active">
+<section class="hero">
+  <img class="hero-bg-img" src="https://images.unsplash.com/photo-1555244162-803834f70033?w=1600&q=80" alt="Elegant catering buffet setup" fetchpriority="high">
+  <div class="hero-overlay"></div>
+  <div class="hero-content container" style="padding-top:calc(var(--nav-h) + 40px);padding-bottom:60px;">
+    <div class="hero-badge"><i class="fas fa-star"></i> India's #1 Premium Catering Service</div>
+    <h1>Delicious Catering<br>for <em>Every Occasion</em></h1>
+    <p class="hero-desc">From intimate gatherings to grand weddings — we craft unforgettable culinary experiences that delight every palate and create lasting memories.</p>
+    <div class="hero-btns">
+      <button class="btn btn-hero btn-hero-primary" data-page="booking"><i class="fas fa-calendar-check"></i> Book Now</button>
+      <button class="btn btn-hero btn-hero-outline" data-page="menu"><i class="fas fa-utensils"></i> Explore Menu</button>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>2,500+</strong><span>Events Catered</span></div>
+      <div class="hero-stat"><strong>98%</strong><span>Happy Clients</span></div>
+      <div class="hero-stat"><strong>150+</strong><span>Signature Dishes</span></div>
+      <div class="hero-stat"><strong>12 Yrs</strong><span>Experience</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true"><i class="fas fa-chevron-down" style="display:block;margin-bottom:4px"></i>SCROLL</div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label"><i class="fas fa-fire"></i> Popular Picks</div>
+      <h2 class="section-title">Our Signature <em>Dishes</em></h2>
+      <p class="section-desc">Handcrafted by our master chefs using the finest ingredients — each dish tells a story of tradition, passion, and culinary innovation.</p>
+    </div>
+    <div class="dishes-grid" id="home-dishes"></div>
+    <div style="text-align:center;margin-top:40px" class="reveal">
+      <button class="btn btn-outline btn-lg" data-page="menu"><i class="fas fa-utensils"></i> View Full Menu</button>
+    </div>
+  </div>
+</section>
+<section class="section section-bg">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label"><i class="fas fa-concierge-bell"></i> What We Offer</div>
+      <h2 class="section-title">Catering for <em>Every Event</em></h2>
+      <p class="section-desc">Tailored packages designed to make your most special moments truly extraordinary — from concept to final presentation.</p>
+    </div>
+    <div class="services-grid" id="home-services"></div>
+    <div style="text-align:center;margin-top:44px" class="reveal">
+      <button class="btn btn-outline btn-lg" data-page="services"><i class="fas fa-arrow-right"></i> All Services & Packages</button>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label"><i class="fas fa-heart"></i> Client Love</div>
+      <h2 class="section-title">What Our <em>Clients Say</em></h2>
+      <p class="section-desc">Real stories from real clients who trusted us with their most memorable events.</p>
+    </div>
+    <div class="testimonials-grid" id="testimonials-grid"></div>
+  </div>
+</section>
+<section class="section section-bg">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label"><i class="fas fa-truck"></i> Live Tracking</div>
+      <h2 class="section-title">Track Your <em>Order</em></h2>
+      <p class="section-desc">Stay updated in real-time as we prepare and deliver your catering experience.</p>
+    </div>
+    <div class="tracking-card reveal">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:8px">
+        <div>
+          <p style="font-weight:600;font-size:16px">Order #SF-2025-1842 · Wedding Package</p>
+          <p style="font-size:13px;color:var(--text3);margin-top:2px">Priya & Rahul's Reception — Leela Palace, Bengaluru</p>
+        </div>
+        <span style="background:rgba(232,93,4,0.1);color:var(--primary);padding:6px 16px;border-radius:20px;font-size:13px;font-weight:600">On the Way 🚚</span>
+      </div>
+      <div class="track-steps" id="track-steps"></div>
+      <p style="text-align:center;color:var(--text2);font-size:14px;margin-top:4px">🚚 Your team is <strong>12 km away</strong> · ETA <strong>35 minutes</strong></p>
+    </div>
+  </div>
+</section>
+<section class="section" style="background:linear-gradient(135deg,var(--dark),var(--primary-dark));text-align:center;">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label" style="background:rgba(255,255,255,0.12);color:#fff;margin:0 auto 20px;display:inline-flex"><i class="fas fa-calendar-check"></i> Ready to Book?</div>
+      <h2 style="color:#fff;margin-bottom:14px">Let's Create Something <em style="color:var(--gold)">Extraordinary</em></h2>
+      <p style="color:rgba(255,255,255,0.75);max-width:520px;margin:0 auto 32px;font-size:17px;line-height:1.7">Tell us about your event and we'll design a custom menu that leaves your guests speechless.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-hero btn-hero-primary" data-page="booking"><i class="fas fa-calendar-check"></i> Get a Free Quote</button>
+        <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="btn btn-hero btn-hero-outline"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer style="background:var(--dark);color:rgba(255,255,255,0.8);padding:64px 0 0;">
+  <div class="container">
+    <div class="footer-grid" style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px;">
+      <div>
+        <div style="font-family:var(--font-display);font-size:26px;color:#fff;margin-bottom:12px;">🍽 <span style="color:var(--gold)">Saffron</span> Feast</div>
+        <p style="font-size:14px;line-height:1.8;opacity:0.65;margin-bottom:20px;">Creating unforgettable culinary experiences for weddings, corporate events, birthdays, and celebrations across India since 2012.</p>
+        <div style="display:flex;gap:10px;">
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/919876543210" class="social-link"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-size:16px;color:#fff;margin-bottom:16px;font-family:var(--font-display);">Quick Links</h4>
+        <span class="footer-link" data-page="home">Home</span>
+        <span class="footer-link" data-page="menu">Our Menu</span>
+        <span class="footer-link" data-page="services">Services</span>
+        <span class="footer-link" data-page="booking">Book Now</span>
+        <span class="footer-link" data-page="contact">Contact</span>
+      </div>
+      <div>
+        <h4 style="font-size:16px;color:#fff;margin-bottom:16px;font-family:var(--font-display);">Services</h4>
+        <span class="footer-link">Wedding Catering</span>
+        <span class="footer-link">Corporate Events</span>
+        <span class="footer-link">Birthday Parties</span>
+        <span class="footer-link">Live Food Counters</span>
+        <span class="footer-link">Home Delivery</span>
+      </div>
+      <div>
+        <h4 style="font-size:16px;color:#fff;margin-bottom:16px;font-family:var(--font-display);">Contact Us</h4>
+        <span class="footer-link"><i class="fas fa-phone" style="color:var(--primary);margin-right:8px;width:14px"></i>+91 98765 43210</span>
+        <span class="footer-link"><i class="fas fa-envelope" style="color:var(--primary);margin-right:8px;width:14px"></i>hello@saffronfeast.in</span>
+        <span class="footer-link"><i class="fas fa-map-marker-alt" style="color:var(--primary);margin-right:8px;width:14px"></i>Bengaluru, Karnataka</span>
+        <span class="footer-link"><i class="fas fa-clock" style="color:var(--primary);margin-right:8px;width:14px"></i>Mon–Sun · 8 AM–10 PM</span>
+      </div>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(255,255,255,0.08);padding:20px 0;text-align:center;font-size:13px;opacity:0.4;">
+    <div class="container"><p>© 2025 Saffron Feast Premium Catering. All Rights Reserved. Made with ❤️ in Bengaluru</p></div>
+  </div>
+</footer>
+<style>
+  .social-link{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,0.08);display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:16px;transition:var(--transition);text-decoration:none;}
+  .social-link:hover{background:var(--primary);transform:translateY(-3px);}
+  .footer-link{display:block;font-size:14px;opacity:0.65;margin-bottom:10px;cursor:pointer;transition:var(--transition-fast);}
+  .footer-link:hover{opacity:1;color:var(--gold);}
+  @media(max-width:1024px){.footer-grid{grid-template-columns:1fr 1fr!important;}}
+  @media(max-width:640px){.footer-grid{grid-template-columns:1fr!important;gap:28px!important;}}
+</style>
+</div>
+
+<!-- ══════════════════════════════════════════════════════
+     SERVICES PAGE
+     ══════════════════════════════════════════════════════ -->
+<div id="services-page" class="page">
+<div style="padding-top:var(--nav-h);">
+  <div style="background:linear-gradient(135deg,var(--dark) 0%,var(--primary) 100%);padding:72px 0 56px;text-align:center;color:#fff;">
+    <div class="container">
+      <div class="section-label" style="background:rgba(255,255,255,0.15);color:#fff;display:inline-flex;margin-bottom:16px;"><i class="fas fa-concierge-bell"></i> Our Services</div>
+      <h1>Premium Catering <em style="color:var(--gold)">Packages</em></h1>
+      <p style="opacity:.8;margin-top:12px;font-size:18px;">Crafted with love. Delivered with excellence.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center;">
+        <div class="section-label" style="display:inline-flex;"><i class="fas fa-star"></i> All Packages</div>
+        <h2 class="section-title">Choose Your <em>Perfect Package</em></h2>
+        <p class="section-desc" style="margin-inline:auto;">Every package is fully customizable. Talk to our event specialists for a bespoke quote tailored to your exact vision.</p>
+      </div>
+      <div class="services-grid" id="all-services"></div>
+    </div>
+  </section>
+  <section class="section section-bg">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center;">
+        <div class="section-label" style="display:inline-flex;"><i class="fas fa-trophy"></i> Why Us</div>
+        <h2 class="section-title">Why <em>Saffron Feast?</em></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px;">
+        <div class="reveal" style="background:var(--card);border-radius:var(--radius);padding:28px;border:1px solid var(--border);text-align:center;"><div style="font-size:36px;margin-bottom:12px;">👨‍🍳</div><h4 style="margin-bottom:8px;">Master Chefs</h4><p style="color:var(--text2);font-size:14px;line-height:1.65;">Our team of 50+ trained chefs bring decades of expertise from 5-star hotels across India.</p></div>
+        <div class="reveal" style="background:var(--card);border-radius:var(--radius);padding:28px;border:1px solid var(--border);text-align:center;"><div style="font-size:36px;margin-bottom:12px;">🌿</div><h4 style="margin-bottom:8px;">Fresh Ingredients</h4><p style="color:var(--text2);font-size:14px;line-height:1.65;">Farm-to-table produce sourced fresh every morning from trusted local suppliers.</p></div>
+        <div class="reveal" style="background:var(--card);border-radius:var(--radius);padding:28px;border:1px solid var(--border);text-align:center;"><div style="font-size:36px;margin-bottom:12px;">⏱</div><h4 style="margin-bottom:8px;">Always On Time</h4><p style="color:var(--text2);font-size:14px;line-height:1.65;">100% on-time delivery record across 2,500+ events. Your schedule is our commitment.</p></div>
+        <div class="reveal" style="background:var(--card);border-radius:var(--radius);padding:28px;border:1px solid var(--border);text-align:center;"><div style="font-size:36px;margin-bottom:12px;">🏅</div><h4 style="margin-bottom:8px;">FSSAI Certified</h4><p style="color:var(--text2);font-size:14px;line-height:1.65;">Fully licensed, insured, and certified. Your safety and satisfaction are our top priority.</p></div>
+      </div>
+    </div>
+  </section>
+  <footer style="background:var(--dark);padding:24px 0;text-align:center;"><p style="color:rgba(255,255,255,0.4);font-size:13px;">© 2025 Saffron Feast Premium Catering. All Rights Reserved.</p></footer>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════
+     MENU PAGE
+     ══════════════════════════════════════════════════════ -->
+<div id="menu-page" class="page">
+<div style="padding-top:var(--nav-h);">
+  <div style="background:linear-gradient(135deg,var(--dark) 0%,var(--primary) 100%);padding:64px 0;text-align:center;color:#fff;">
+    <div class="container">
+      <div class="section-label" style="background:rgba(255,255,255,0.15);color:#fff;display:inline-flex;margin-bottom:16px;"><i class="fas fa-utensils"></i> Full Menu</div>
+      <h1>Explore Our <em style="color:var(--gold)">Culinary World</em></h1>
+      <p style="opacity:.8;margin-top:12px;font-size:18px;max-width:500px;margin-inline:auto;">150+ dishes crafted with passion, served with perfection</p>
+    </div>
+  </div>
+  <div class="container" style="padding-top:36px;padding-bottom:80px;">
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:32px;">
+      <button class="filter-btn active" data-filter="all">🍽 All Items</button>
+      <button class="filter-btn" data-filter="veg">🥗 Veg Only</button>
+      <button class="filter-btn" data-filter="nonveg">🍗 Non-Veg</button>
+      <button class="filter-btn" data-filter="starter">🥘 Starters</button>
+      <button class="filter-btn" data-filter="main">🍛 Main Course</button>
+      <button class="filter-btn" data-filter="dessert">🍮 Desserts</button>
+      <div style="display:flex;align-items:center;gap:10px;margin-left:auto;flex-wrap:wrap;">
+        <label style="font-size:14px;color:var(--text2);font-weight:500;white-space:nowrap;">Max Price:</label>
+        <input type="range" id="price-range" min="100" max="1500" value="1500" step="50" style="width:130px;accent-color:var(--primary);">
+        <span id="price-display" style="font-weight:700;color:var(--primary);font-size:14px;min-width:52px;">₹1500</span>
+      </div>
+    </div>
+    <div class="dishes-grid" id="menu-grid"></div>
+  </div>
+  <footer style="background:var(--dark);padding:24px 0;text-align:center;"><p style="color:rgba(255,255,255,0.4);font-size:13px;">© 2025 Saffron Feast Premium Catering. All Rights Reserved.</p></footer>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════
+     BOOKING PAGE
+     ══════════════════════════════════════════════════════ -->
+<div id="booking-page" class="page">
+<div style="padding-top:var(--nav-h);">
+  <div style="max-width:720px;margin:0 auto;padding:40px 24px 80px;">
+    <div id="booking-form-wrap" style="background:var(--card);border-radius:var(--radius-lg);padding:48px;box-shadow:var(--shadow-lg);border:1px solid var(--border);">
+      <div class="section-label" style="margin-bottom:16px;"><i class="fas fa-calendar-check"></i> Reserve Your Date</div>
+      <h2 style="font-size:clamp(28px,4vw,40px);margin-bottom:8px;">Book Your <em>Event</em></h2>
+      <p style="color:var(--text2);margin-bottom:36px;font-size:16px;">Fill in the details and our team will reach out within 2 hours with a custom quote.</p>
+      <p style="font-size:13px;font-weight:700;color:var(--text2);margin-bottom:12px;letter-spacing:.5px;text-transform:uppercase;">Select Event Type</p>
+      <div class="event-types" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px;">
+        <div class="event-type selected" data-event="Wedding"><i class="fas fa-rings-wedding"></i><span>Wedding</span></div>
+        <div class="event-type" data-event="Birthday"><i class="fas fa-birthday-cake"></i><span>Birthday</span></div>
+        <div class="event-type" data-event="Corporate"><i class="fas fa-briefcase"></i><span>Corporate</span></div>
+        <div class="event-type" data-event="House Party"><i class="fas fa-home"></i><span>House Party</span></div>
+        <div class="event-type" data-event="Engagement"><i class="fas fa-heart"></i><span>Engagement</span></div>
+        <div class="event-type" data-event="Other"><i class="fas fa-star"></i><span>Other</span></div>
+      </div>
+      <div class="booking-row" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px;">
+        <div class="form-group"><label>Full Name *</label><input type="text" class="form-control" id="b-name" placeholder="Your full name" autocomplete="name"></div>
+        <div class="form-group"><label>Phone Number *</label><input type="tel" class="form-control" id="b-phone" placeholder="+91 XXXXX XXXXX" autocomplete="tel"></div>
+      </div>
+      <div class="booking-row" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px;">
+        <div class="form-group"><label>Event Date *</label><input type="date" class="form-control" id="b-date"></div>
+        <div class="form-group"><label>Number of Guests *</label><input type="number" class="form-control" id="b-guests" placeholder="e.g. 200" min="1"></div>
+      </div>
+      <div class="form-group" style="margin-bottom:18px;"><label>Venue / Location</label><input type="text" class="form-control" id="b-venue" placeholder="Event venue or city"></div>
+      <div class="form-group" style="margin-bottom:18px;"><label>Meal Preference</label><select class="form-control" id="b-meal"><option value="">Select preference</option><option>Pure Vegetarian</option><option>Non-Vegetarian</option><option>Mixed (Veg + Non-Veg)</option><option>Jain Friendly</option></select></div>
+      <div class="form-group" style="margin-bottom:24px;"><label>Special Requests</label><textarea class="form-control" id="b-requests" rows="3" placeholder="Dietary requirements, theme preferences, special dishes..."></textarea></div>
+
+      <!-- ✅ UPDATED PAYMENT SECTION — data-method + click popup -->
+      <div class="payment-methods">
+        <p class="pay-title">PAYMENT METHODS ACCEPTED <span style="font-size:11px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--text3);">(Click to view payment details)</span></p>
+        <div class="payment-tags">
+          <span class="payment-tag" data-method="upi"><i class="fas fa-mobile-alt"></i> UPI / GPay</span>
+          <span class="payment-tag" data-method="bank"><i class="fas fa-university"></i> Bank Transfer</span>
+          <span class="payment-tag" data-method="cash"><i class="fas fa-money-bill-wave"></i> Cash</span>
+          <span class="payment-tag" data-method="card"><i class="fas fa-credit-card"></i> Credit / Debit Card</span>
+          <span class="payment-tag" data-method="phonepe"><i class="fas fa-mobile-alt"></i> PhonePe</span>
+        </div>
+        <p id="payment-error" style="color:#e85d04;font-size:12px;margin:10px 0 0;display:none;">⚠ Please select a payment method</p>
+      </div>
+      <!-- ✅ END UPDATED PAYMENT SECTION -->
+
+      <button id="booking-submit-btn" class="btn btn-primary btn-full btn-lg"><i class="fas fa-paper-plane"></i> Send Booking Request</button>
+    </div>
+    <div id="success-panel" class="success-panel">
+      <div class="success-circle">✓</div>
+      <h2 style="font-size:clamp(26px,4vw,36px);margin-bottom:12px;">Booking Received!</h2>
+      <p style="color:var(--text2);font-size:16px;line-height:1.75;max-width:400px;margin:0 auto;">Our team will contact you within <strong>2 hours</strong> to confirm your <strong id="event-type-display">Wedding</strong> catering with a detailed quote.</p>
+      <div class="booking-ref-card">
+        <div class="booking-ref-label">Booking Reference</div>
+        <div class="booking-ref-num">SF-2025-<span id="booking-ref">0000</span></div>
+        <p style="font-size:12px;color:var(--text3);margin-top:6px;">Save this for your records · Check WhatsApp for updates</p>
+      </div>
+      <div style="display:flex;gap:14px;justify-content:center;margin-top:24px;flex-wrap:wrap;">
+        <button id="booking-reset-btn" class="btn btn-outline"><i class="fas fa-plus"></i> New Booking</button>
+        <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Track on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <footer style="background:var(--dark);padding:24px 0;text-align:center;"><p style="color:rgba(255,255,255,0.4);font-size:13px;">© 2025 Saffron Feast Premium Catering. All Rights Reserved.</p></footer>
+</div>
+<style>
+  .event-type{padding:16px 12px;border-radius:var(--radius);border:2px solid var(--border2);text-align:center;cursor:pointer;transition:var(--transition);background:var(--bg2);user-select:none;}
+  .event-type:hover,.event-type.selected{border-color:var(--primary);background:rgba(232,93,4,0.06);}
+  .event-type i{font-size:24px;color:var(--primary);display:block;margin-bottom:8px;}
+  .event-type span{font-size:14px;font-weight:600;color:var(--text);}
+
+  /* Payment Tags */
+  .payment-methods{background:var(--bg2);border:1px solid var(--border2);border-radius:var(--radius);padding:20px 24px;margin-bottom:28px;}
+  .pay-title{font-size:12px;font-weight:700;color:var(--text2);letter-spacing:1px;text-transform:uppercase;margin:0 0 14px 0;}
+  .payment-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:4px;}
+  .payment-tag{padding:9px 18px;border-radius:999px;border:1.5px solid var(--border2);background:var(--card);font-size:13px;font-weight:600;color:var(--text);white-space:nowrap;cursor:pointer;user-select:none;transition:var(--transition);}
+  .payment-tag i{margin-right:6px;}
+  .payment-tag:hover{border-color:var(--primary);background:rgba(232,93,4,0.06);color:var(--primary);}
+  .payment-tag.selected{border-color:var(--primary);background:rgba(232,93,4,0.12);color:var(--primary);box-shadow:0 0 0 3px rgba(232,93,4,0.15);}
+
+  @media(max-width:600px){#booking-form-wrap{padding:28px 20px!important;}.booking-row{grid-template-columns:1fr!important;}.event-types{grid-template-columns:repeat(2,1fr)!important;}}
+</style>
+</div>
+
+<!-- ══════════════════════════════════════════════════════
+     CONTACT PAGE
+     ══════════════════════════════════════════════════════ -->
+<div id="contact-page" class="page">
+<div style="padding-top:var(--nav-h);">
+  <div style="background:linear-gradient(135deg,var(--dark) 0%,var(--primary) 100%);padding:64px 0 56px;text-align:center;color:#fff;">
+    <div class="container">
+      <div class="section-label" style="background:rgba(255,255,255,0.15);color:#fff;display:inline-flex;margin-bottom:16px;"><i class="fas fa-headset"></i> Get In Touch</div>
+      <h1>Let's Plan Your <em style="color:var(--gold)">Perfect Event</em></h1>
+      <p style="opacity:.8;margin-top:12px;font-size:17px;max-width:480px;margin-inline:auto;line-height:1.7;">Our event specialists respond within 2 hours, 7 days a week.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid" style="display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:start;">
+        <div class="reveal-left">
+          <div class="section-label" style="margin-bottom:16px;"><i class="fas fa-map-marker-alt"></i> Find Us</div>
+          <h2 class="section-title" style="margin-bottom:16px;">We'd Love to <em>Hear From You</em></h2>
+          <p style="color:var(--text2);line-height:1.75;margin-bottom:36px;font-size:16px;">Whether you're planning a grand wedding or an intimate birthday dinner, our team is here to make it absolutely perfect.</p>
+          <div style="display:flex;flex-direction:column;gap:20px;">
+            <div style="display:flex;gap:16px;align-items:flex-start;"><div style="width:48px;height:48px;border-radius:12px;background:rgba(232,93,4,0.1);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;"><i class="fas fa-phone"></i></div><div><strong style="display:block;font-size:15px;margin-bottom:3px;">Call Us</strong><span style="font-size:14px;color:var(--text2);line-height:1.6;">+91 98765 43210<br>Mon–Sun · 8 AM–10 PM</span></div></div>
+            <div style="display:flex;gap:16px;align-items:flex-start;"><div style="width:48px;height:48px;border-radius:12px;background:rgba(232,93,4,0.1);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;"><i class="fas fa-envelope"></i></div><div><strong style="display:block;font-size:15px;margin-bottom:3px;">Email</strong><span style="font-size:14px;color:var(--text2);line-height:1.6;">hello@saffronfeast.in<br>We reply within 2 hours</span></div></div>
+            <div style="display:flex;gap:16px;align-items:flex-start;"><div style="width:48px;height:48px;border-radius:12px;background:rgba(37,211,102,0.1);color:#25D366;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;"><i class="fab fa-whatsapp"></i></div><div><strong style="display:block;font-size:15px;margin-bottom:3px;">WhatsApp</strong><a href="https://wa.me/919876543210" target="_blank" style="font-size:14px;color:var(--text2);line-height:1.6;text-decoration:none;">+91 98765 43210<br><span style="color:#25D366;font-weight:600;">Chat with us instantly →</span></a></div></div>
+            <div style="display:flex;gap:16px;align-items:flex-start;"><div style="width:48px;height:48px;border-radius:12px;background:rgba(232,93,4,0.1);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;"><i class="fas fa-map-marker-alt"></i></div><div><strong style="display:block;font-size:15px;margin-bottom:3px;">Office</strong><span style="font-size:14px;color:var(--text2);line-height:1.6;">42 MG Road, Indiranagar<br>Bengaluru, Karnataka 560038</span></div></div>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div style="background:var(--card);border-radius:var(--radius-lg);padding:40px;box-shadow:var(--shadow);border:1px solid var(--border);">
+            <h3 style="font-size:26px;margin-bottom:6px;">Send Us a <em>Message</em></h3>
+            <p style="color:var(--text3);font-size:14px;margin-bottom:28px;">We'll get back to you within 2 hours.</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px;">
+              <div class="form-group"><label>Your Name *</label><input type="text" class="form-control" id="c-name" placeholder="Full name" autocomplete="name"></div>
+              <div class="form-group"><label>Phone</label><input type="tel" class="form-control" placeholder="+91 XXXXX XXXXX" autocomplete="tel"></div>
+            </div>
+            <div class="form-group" style="margin-bottom:18px;"><label>Email Address *</label><input type="email" class="form-control" id="c-email" placeholder="you@example.com" autocomplete="email"></div>
+            <div class="form-group" style="margin-bottom:18px;"><label>Subject</label><input type="text" class="form-control" placeholder="e.g. Wedding Catering Enquiry"></div>
+            <div class="form-group" style="margin-bottom:24px;"><label>Message *</label><textarea class="form-control" id="c-message" rows="4" placeholder="Tell us about your event..."></textarea></div>
+            <button id="contact-submit-btn" class="btn btn-primary btn-full btn-lg"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </div>
+          <div style="border-radius:var(--radius);overflow:hidden;margin-top:24px;border:1px solid var(--border);">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9970823456754!2d77.63803901482201!3d12.97184829085695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xf8dfc3e8517e4fe0!2sIndiranagar%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1649836754321!5m2!1sen!2sin" width="100%" height="220" style="border:0;display:block;" allowfullscreen loading="lazy" title="Saffron Feast Office Location"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer style="background:var(--dark);padding:24px 0;text-align:center;"><p style="color:rgba(255,255,255,0.4);font-size:13px;">© 2025 Saffron Feast Premium Catering. All Rights Reserved.</p></footer>
+</div>
+<style>
+  @media(max-width:900px){.contact-grid{grid-template-columns:1fr!important;gap:32px!important;}}
+</style>
+</div>
+
+<!-- CART SIDEBAR -->
+<div id="cart-sidebar" role="complementary" aria-label="Shopping cart">
+  <div class="cart-header">
+    <h3>🛒 Your Cart</h3>
+    <button class="cart-close" id="cart-close-btn" aria-label="Close cart">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items">
+    <div class="cart-empty">
+      <i class="fas fa-shopping-bag"></i>
+      <p>Your cart is empty</p>
+      <small>Add dishes from the menu!</small>
+    </div>
+  </div>
+  <div class="cart-footer" id="cart-footer" style="display:none">
+    <div class="cart-total"><span>Subtotal</span><strong id="cart-total">₹0</strong></div>
+    <button class="btn btn-primary btn-full" id="cart-checkout-btn"><i class="fas fa-calendar-check"></i> Proceed to Book</button>
+  </div>
+</div>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/919876543210?text=Hi%20Saffron%20Feast!" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+  <span class="whatsapp-tooltip">Chat with us!</span>
+</a>
+
+<!-- ✅ PAYMENT MODAL — popup for each payment method -->
+<div id="payment-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="pay-modal-title-text" style="display:none">  <div class="payment-modal-card">
+    <div class="pay-modal-header">
+      <div class="pay-modal-title">
+        <div class="pay-modal-icon" id="pay-modal-icon"></div>
+        <div>
+          <div class="pay-modal-name" id="pay-modal-title-text">Payment Details</div>
+          <div class="pay-modal-sub" id="pay-modal-sub">Select your preferred method</div>
+        </div>
+      </div>
+      <button class="pay-modal-close" id="pay-modal-close-btn" aria-label="Close payment modal">✕</button>
+    </div>
+    <div class="pay-modal-divider"></div>
+    <div class="pay-modal-body" id="pay-modal-body"></div>
+  </div>
+</div>
+<!-- ✅ END PAYMENT MODAL -->
+
+<!-- JAVASCRIPT -->
+<script src="js/data.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/booking.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
